@@ -1,0 +1,20 @@
+# BioLab YOLO Training Dependencies
+# For Backend.AI GPU Cluster (SKKU Supercomputing Center)
+
+# Core ML
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data processing
+numpy<2.0
+pandas
+opencv-python-headless
+
+# Config
+pyyaml
+
+# Utilities
+tqdm
+matplotlib
+seaborn

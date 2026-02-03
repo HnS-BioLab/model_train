@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Training outputs (don't commit large files)
+output/
+runs/
+*.pt
+*.pth
+*.onnx
+
+# Datasets (uploaded separately)
+data/
+datasets/
+*.jpg
+*.png
+*.jpeg
+
+# Logs
+*.log
+*.cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
